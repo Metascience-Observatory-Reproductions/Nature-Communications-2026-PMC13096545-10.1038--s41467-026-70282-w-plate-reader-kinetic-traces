@@ -1,0 +1,971 @@
+{
+ "method": "rngdetect.report.chance",
+ "n_sequences": 1306300000.0,
+ "cut_one_in": 10000,
+ "groups": [
+  {
+   "group": "Fig5a Control 1 and 2 reads 1-2",
+   "tier": "detector",
+   "n": 4,
+   "note": "reads 1-2 of Control 1 and 2 at the shared level (6500)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 1.0814079000000001e-05,
+   "evidence_bits": 49.06,
+   "cost_bits": 40.53,
+   "net_bits": 8.53,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a Control 1 reads 3-72",
+   "tier": "detector",
+   "n": 70,
+   "note": "reads 3-72 at the shared level (6500); constants for the whole seed-42 sheet: level 6500; SDs 400, 300, 500; 74 normals + 1 integer after each trace; a-MSH line 7000/1400/2500/2300 with knots at reads 36 and 60",
+   "scored_on": "values",
+   "free_parameters": 12,
+   "tolerance": 2.4724362e-05,
+   "evidence_bits": 652.48,
+   "cost_bits": 0.0,
+   "net_bits": 652.48,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a Control 2 reads 4-72",
+   "tier": "detector",
+   "n": 69,
+   "note": "reads 4-72 at the shared level (6500)",
+   "scored_on": "values",
+   "selected_from": 72,
+   "free_parameters": 0,
+   "tolerance": 2.4140918e-05,
+   "evidence_bits": 790.62,
+   "cost_bits": 15.86,
+   "net_bits": 774.75,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a Control 3 reads 1-35",
+   "tier": "detector",
+   "n": 35,
+   "note": "reads 1-35 at the shared level (6500)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 2.1780821e-05,
+   "evidence_bits": 412.28,
+   "cost_bits": 0.0,
+   "net_bits": 412.28,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a Control 3 reads 37-72",
+   "tier": "detector",
+   "n": 36,
+   "note": "reads 37-72 at the shared level (6500)",
+   "scored_on": "values",
+   "selected_from": 37,
+   "free_parameters": 0,
+   "tolerance": 2.3789953000000002e-05,
+   "evidence_bits": 416.75,
+   "cost_bits": 5.21,
+   "net_bits": 411.54,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a a-MSH 1 reads 1-15",
+   "tier": "detector",
+   "n": 15,
+   "note": "reads 1-15 at the shared level (a-MSH line); after 6 traces the Source Data does not contain",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 3.6756677000000004e-05,
+   "evidence_bits": 176.58,
+   "cost_bits": 13.97,
+   "net_bits": 162.62,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a a-MSH 1 reads 17-29",
+   "tier": "detector",
+   "n": 13,
+   "note": "reads 17-29 at the shared level (a-MSH line)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 3.8954319999999995e-05,
+   "evidence_bits": 152.05,
+   "cost_bits": 0.0,
+   "net_bits": 152.05,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a a-MSH 1 reads 31-72",
+   "tier": "detector",
+   "n": 42,
+   "note": "reads 31-72 at the shared level (a-MSH line)",
+   "scored_on": "values",
+   "selected_from": 44,
+   "free_parameters": 0,
+   "tolerance": 2.5696640000000007e-05,
+   "evidence_bits": 488.59,
+   "cost_bits": 9.89,
+   "net_bits": 478.71,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a a-MSH 2 reads 1-11",
+   "tier": "detector",
+   "n": 11,
+   "note": "reads 1-11 at the shared level (a-MSH line)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 3.2685941e-05,
+   "evidence_bits": 128.51,
+   "cost_bits": 0.0,
+   "net_bits": 128.51,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a a-MSH 2 reads 13-22",
+   "tier": "detector",
+   "n": 10,
+   "note": "reads 13-22 at the shared level (a-MSH line)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 2.6528549999999995e-05,
+   "evidence_bits": 118.7,
+   "cost_bits": 0.0,
+   "net_bits": 118.7,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a a-MSH 2 reads 24-72",
+   "tier": "detector",
+   "n": 49,
+   "note": "reads 24-72 at the shared level (a-MSH line)",
+   "scored_on": "values",
+   "selected_from": 51,
+   "free_parameters": 0,
+   "tolerance": 3.3160689999999995e-05,
+   "evidence_bits": 566.65,
+   "cost_bits": 10.32,
+   "net_bits": 556.33,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a a-MSH 3 reads 1-46",
+   "tier": "detector",
+   "n": 46,
+   "note": "reads 1-46 at the shared level (a-MSH line)",
+   "scored_on": "values",
+   "selected_from": 47,
+   "free_parameters": 0,
+   "tolerance": 7.980142e-05,
+   "evidence_bits": 546.68,
+   "cost_bits": 5.55,
+   "net_bits": 541.12,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a a-MSH 3 reads 48-72",
+   "tier": "detector",
+   "n": 25,
+   "note": "reads 48-72 at the shared level (a-MSH line)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 1.9015230000000006e-05,
+   "evidence_bits": 286.04,
+   "cost_bits": 0.0,
+   "net_bits": 286.04,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a si-STIM1#1+a-MSH 1 reads 1-7",
+   "tier": "detector",
+   "n": 7,
+   "note": "reads 1-7 at the shared level (6500)",
+   "scored_on": "values",
+   "selected_from": 72,
+   "free_parameters": 0,
+   "tolerance": 2.4338540000000004e-05,
+   "evidence_bits": 84.51,
+   "cost_bits": 30.46,
+   "net_bits": 54.05,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a si-STIM1#1+a-MSH 2 reads 1-10",
+   "tier": "detector",
+   "n": 10,
+   "note": "reads 1-10 at the shared level (6500)",
+   "scored_on": "values",
+   "selected_from": 72,
+   "free_parameters": 0,
+   "tolerance": 2.4049837e-05,
+   "evidence_bits": 120.78,
+   "cost_bits": 38.96,
+   "net_bits": 81.81,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a si-STIM1#1+a-MSH 3 reads 1-15",
+   "tier": "detector",
+   "n": 15,
+   "note": "reads 1-15 at the shared level (6500)",
+   "scored_on": "values",
+   "selected_from": 72,
+   "free_parameters": 0,
+   "tolerance": 2.4341183e-05,
+   "evidence_bits": 176.92,
+   "cost_bits": 50.04,
+   "net_bits": 126.88,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a si-STIM1#2+a-MSH 1 reads 1-18",
+   "tier": "detector",
+   "n": 18,
+   "note": "reads 1-18 at the shared level (6500)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 2.4834217e-05,
+   "evidence_bits": 206.1,
+   "cost_bits": 0.0,
+   "net_bits": 206.1,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a si-STIM1#2+a-MSH 1 reads 45-72",
+   "tier": "detector",
+   "n": 28,
+   "note": "reads 45-72 at the shared level (6500)",
+   "scored_on": "values",
+   "selected_from": 54,
+   "free_parameters": 0,
+   "tolerance": 3.3495736e-05,
+   "evidence_bits": 322.2,
+   "cost_bits": 50.74,
+   "net_bits": 271.46,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a si-STIM1#2+a-MSH 2 reads 1-72",
+   "tier": "detector",
+   "n": 72,
+   "note": "reads 1-72 at the shared level (6500)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 3.4115875e-05,
+   "evidence_bits": 824.89,
+   "cost_bits": 0.0,
+   "net_bits": 824.89,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5a si-STIM1#2+a-MSH 3 reads 1-72",
+   "tier": "detector",
+   "n": 72,
+   "note": "reads 1-72 at the shared level (6500)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 3.1444185000000005e-05,
+   "evidence_bits": 830.66,
+   "cost_bits": 0.0,
+   "net_bits": 830.66,
+   "seed": "42"
+  },
+  {
+   "group": "Fig5k a-MSH 1 reads 6-36",
+   "tier": "detector",
+   "n": 31,
+   "note": "reads 6-36 at the shared level (6000); divisors 12520, 10612, 12082; level 6000; SD 300; 72 normals after each trace",
+   "scored_on": "values",
+   "selected_from": 72,
+   "free_parameters": 6,
+   "tolerance": 1.1062299999999997e-05,
+   "evidence_bits": 283.11,
+   "cost_bits": 108.12,
+   "net_bits": 174.99,
+   "seed": "2025"
+  },
+  {
+   "group": "Fig5k a-MSH 2 reads 6-36",
+   "tier": "detector",
+   "n": 31,
+   "note": "reads 6-36 at the shared level (6000)",
+   "scored_on": "values",
+   "selected_from": 72,
+   "free_parameters": 0,
+   "tolerance": 9.517529999999997e-06,
+   "evidence_bits": 359.93,
+   "cost_bits": 67.59,
+   "net_bits": 292.34,
+   "seed": "2025"
+  },
+  {
+   "group": "Fig5k a-MSH 3 reads 6-36",
+   "tier": "detector",
+   "n": 31,
+   "note": "reads 6-36 at the shared level (6000)",
+   "scored_on": "values",
+   "selected_from": 72,
+   "free_parameters": 0,
+   "tolerance": 6.786949999999998e-06,
+   "evidence_bits": 363.91,
+   "cost_bits": 67.59,
+   "net_bits": 296.31,
+   "seed": "2025"
+  },
+  {
+   "group": "Fig5k a-MSH+BAPTA-AM 1 reads 2-72",
+   "tier": "detector",
+   "n": 71,
+   "note": "reads 2-72 at the shared level (3000); divisors 15137, 14096, 13869; level 3000; SD 150",
+   "scored_on": "values",
+   "selected_from": 72,
+   "free_parameters": 5,
+   "tolerance": 4.446059999999996e-06,
+   "evidence_bits": 750.48,
+   "cost_bits": 46.7,
+   "net_bits": 703.78,
+   "seed": "1"
+  },
+  {
+   "group": "Fig5k a-MSH+BAPTA-AM 2 reads 2-72",
+   "tier": "detector",
+   "n": 71,
+   "note": "reads 2-72 at the shared level (3000)",
+   "scored_on": "values",
+   "selected_from": 72,
+   "free_parameters": 0,
+   "tolerance": 5.285189999999996e-06,
+   "evidence_bits": 805.63,
+   "cost_bits": 6.17,
+   "net_bits": 799.46,
+   "seed": "1"
+  },
+  {
+   "group": "Fig5k a-MSH+BAPTA-AM 3 reads 2-72",
+   "tier": "detector",
+   "n": 71,
+   "note": "reads 2-72 at the shared level (3000)",
+   "scored_on": "values",
+   "selected_from": 72,
+   "free_parameters": 0,
+   "tolerance": 5.984570000000001e-06,
+   "evidence_bits": 792.23,
+   "cost_bits": 6.17,
+   "net_bits": 786.06,
+   "seed": "1"
+  },
+  {
+   "group": "Fig6c Control 1 reads 1-44",
+   "tier": "detector",
+   "n": 44,
+   "note": "reads 1-44 at the shared level (6500); SDs 400 and 300 (level 6500, a-MSH line and unused-draw rule shared with Fig5a)",
+   "scored_on": "values",
+   "selected_from": 45,
+   "free_parameters": 2,
+   "tolerance": 2.599934e-05,
+   "evidence_bits": 486.04,
+   "cost_bits": 46.02,
+   "net_bits": 440.02,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c Control 1 reads 46-72",
+   "tier": "detector",
+   "n": 27,
+   "note": "reads 46-72 at the shared level (6500)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 2.4754260000000002e-05,
+   "evidence_bits": 307.01,
+   "cost_bits": 0.0,
+   "net_bits": 307.01,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c Control 2 reads 1-49",
+   "tier": "detector",
+   "n": 49,
+   "note": "reads 1-49 at the shared level (6500)",
+   "scored_on": "values",
+   "selected_from": 50,
+   "free_parameters": 0,
+   "tolerance": 2.3964581999999998e-05,
+   "evidence_bits": 555.51,
+   "cost_bits": 5.64,
+   "net_bits": 549.87,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c Control 2 reads 51-72",
+   "tier": "detector",
+   "n": 22,
+   "note": "reads 51-72 at the shared level (6500)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 2.9801924000000002e-05,
+   "evidence_bits": 255.39,
+   "cost_bits": 0.0,
+   "net_bits": 255.39,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c Control 3 reads 1-72",
+   "tier": "detector",
+   "n": 72,
+   "note": "reads 1-72 at the shared level (6500)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 2.3670021e-05,
+   "evidence_bits": 835.14,
+   "cost_bits": 0.0,
+   "net_bits": 835.14,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c a-MSH 1 reads 1-14",
+   "tier": "detector",
+   "n": 14,
+   "note": "reads 1-14 at the shared level (a-MSH line)",
+   "scored_on": "values",
+   "selected_from": 61,
+   "free_parameters": 0,
+   "tolerance": 2.8941317e-05,
+   "evidence_bits": 166.69,
+   "cost_bits": 44.36,
+   "net_bits": 122.33,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c a-MSH 1 reads 16-26",
+   "tier": "detector",
+   "n": 11,
+   "note": "reads 16-26 at the shared level (a-MSH line)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 3.5559980000000004e-05,
+   "evidence_bits": 130.32,
+   "cost_bits": 0.0,
+   "net_bits": 130.32,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c a-MSH 2 reads 2-27",
+   "tier": "detector",
+   "n": 26,
+   "note": "reads 2-27 at the shared level (a-MSH line)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 5.313267e-05,
+   "evidence_bits": 308.14,
+   "cost_bits": 0.0,
+   "net_bits": 308.14,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c a-MSH 2 reads 29-72",
+   "tier": "detector",
+   "n": 44,
+   "note": "reads 29-72 at the shared level (a-MSH line)",
+   "scored_on": "values",
+   "selected_from": 46,
+   "free_parameters": 0,
+   "tolerance": 2.6518659999999995e-05,
+   "evidence_bits": 503.35,
+   "cost_bits": 10.02,
+   "net_bits": 493.34,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c a-MSH 3 reads 1-20",
+   "tier": "detector",
+   "n": 20,
+   "note": "reads 1-20 at the shared level (a-MSH line)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 4.9211958e-05,
+   "evidence_bits": 236.17,
+   "cost_bits": 0.0,
+   "net_bits": 236.17,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c a-MSH 3 reads 22-72",
+   "tier": "detector",
+   "n": 51,
+   "note": "reads 22-72 at the shared level (a-MSH line)",
+   "scored_on": "values",
+   "selected_from": 52,
+   "free_parameters": 0,
+   "tolerance": 4.071292e-05,
+   "evidence_bits": 578.18,
+   "cost_bits": 5.7,
+   "net_bits": 572.48,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c oligomycin 1 reads 1-43",
+   "tier": "detector",
+   "n": 43,
+   "note": "reads 1-43 at the shared level (6500)",
+   "scored_on": "values",
+   "selected_from": 44,
+   "free_parameters": 0,
+   "tolerance": 3.294923e-05,
+   "evidence_bits": 488.11,
+   "cost_bits": 5.46,
+   "net_bits": 482.65,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c oligomycin 1 reads 45-72",
+   "tier": "detector",
+   "n": 28,
+   "note": "reads 45-72 at the shared level (6500)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 2.4816299000000002e-05,
+   "evidence_bits": 326.31,
+   "cost_bits": 0.0,
+   "net_bits": 326.31,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c oligomycin 2 reads 1-72",
+   "tier": "detector",
+   "n": 72,
+   "note": "reads 1-72 at the shared level (6500)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 2.8431057e-05,
+   "evidence_bits": 822.99,
+   "cost_bits": 0.0,
+   "net_bits": 822.99,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c oligomycin 3 reads 1-32",
+   "tier": "detector",
+   "n": 32,
+   "note": "reads 1-32 at the shared level (6500)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 2.5345325000000005e-05,
+   "evidence_bits": 369.57,
+   "cost_bits": 0.0,
+   "net_bits": 369.57,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c oligomycin 3 reads 34-72",
+   "tier": "detector",
+   "n": 39,
+   "note": "reads 34-72 at the shared level (6500)",
+   "scored_on": "values",
+   "selected_from": 40,
+   "free_parameters": 0,
+   "tolerance": 2.8445225e-05,
+   "evidence_bits": 448.99,
+   "cost_bits": 5.32,
+   "net_bits": 443.66,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c a-MSH+oligomycin 1 reads 1-23",
+   "tier": "detector",
+   "n": 23,
+   "note": "reads 1-23 at the shared level (6500)",
+   "scored_on": "values",
+   "selected_from": 68,
+   "free_parameters": 0,
+   "tolerance": 2.3182804000000002e-05,
+   "evidence_bits": 264.31,
+   "cost_bits": 59.48,
+   "net_bits": 204.84,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c a-MSH+oligomycin 1 reads 69-72",
+   "tier": "detector",
+   "n": 4,
+   "note": "reads 69-72 at the shared level (6500)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 1.3207545999999998e-05,
+   "evidence_bits": 48.74,
+   "cost_bits": 0.0,
+   "net_bits": 48.74,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c a-MSH+oligomycin 2 reads 1-16",
+   "tier": "detector",
+   "n": 16,
+   "note": "reads 1-16 at the shared level (6500)",
+   "scored_on": "values",
+   "selected_from": 65,
+   "free_parameters": 0,
+   "tolerance": 1.9196754e-05,
+   "evidence_bits": 187.3,
+   "cost_bits": 49.2,
+   "net_bits": 138.1,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c a-MSH+oligomycin 2 reads 18-24",
+   "tier": "detector",
+   "n": 7,
+   "note": "reads 18-24 at the shared level (6500)",
+   "scored_on": "values",
+   "free_parameters": 0,
+   "tolerance": 1.5079023e-05,
+   "evidence_bits": 84.01,
+   "cost_bits": 0.0,
+   "net_bits": 84.01,
+   "seed": "123"
+  },
+  {
+   "group": "Fig6c a-MSH+oligomycin 3 reads 1-6",
+   "tier": "detector",
+   "n": 6,
+   "note": "reads 1-6 at the shared level (6500)",
+   "scored_on": "values",
+   "selected_from": 72,
+   "free_parameters": 0,
+   "tolerance": 3.0137835000000004e-05,
+   "evidence_bits": 72.41,
+   "cost_bits": 27.22,
+   "net_bits": 45.19,
+   "seed": "123"
+  },
+  {
+   "group": "Fig5b bars",
+   "tier": "derived",
+   "n": 12,
+   "note": "copies of the 180 min read (read 36) of Fig5a; some copy not-counted cells"
+  },
+  {
+   "group": "Fig6d bars",
+   "tier": "derived",
+   "n": 12,
+   "note": "copies of the 180 min read (read 36) of Fig6c; some copy not-counted cells"
+  },
+  {
+   "group": "read 0 of every trace",
+   "tier": "not_counted",
+   "n": 42,
+   "note": "0 by construction (count / first count - 1)"
+  },
+  {
+   "group": "Fig5a Control 2 reads 3-3 (level 5500)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level 5500 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig5a Control 3 reads 36-36 (level 5500)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level 5500 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig5a a-MSH 1 reads 16-16 (level +5000 on the shared one)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level +5000 on the shared one fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig5a a-MSH 1 read 30",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "not reproduced: count is far from the trace level"
+  },
+  {
+   "group": "Fig5a a-MSH 2 reads 12-12 (level +5000 on the shared one)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level +5000 on the shared one fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig5a a-MSH 2 read 23",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "not reproduced: count is far from the trace level"
+  },
+  {
+   "group": "Fig5a a-MSH 3 reads 47-47 (level +5000 on the shared one)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level +5000 on the shared one fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig5a si-STIM1#1+a-MSH 1 reads 8-72 (level 6000)",
+   "tier": "not_counted",
+   "n": 65,
+   "note": "step with a level 6000 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig5a si-STIM1#1+a-MSH 2 reads 11-72 (level 5500)",
+   "tier": "not_counted",
+   "n": 62,
+   "note": "step with a level 5500 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig5a si-STIM1#1+a-MSH 2 reads 16-16 (level 10500)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level 10500 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig5a si-STIM1#1+a-MSH 3 reads 16-35 (level 5500)",
+   "tier": "not_counted",
+   "n": 20,
+   "note": "step with a level 5500 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig5a si-STIM1#1+a-MSH 3 reads 36-69 (level 5000)",
+   "tier": "not_counted",
+   "n": 34,
+   "note": "step with a level 5000 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig5a si-STIM1#1+a-MSH 3 reads 70-72 (level 5500)",
+   "tier": "not_counted",
+   "n": 3,
+   "note": "step with a level 5500 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig5a si-STIM1#2+a-MSH 1 reads 19-44 (level 5000)",
+   "tier": "not_counted",
+   "n": 26,
+   "note": "step with a level 5000 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig6c Control 1 reads 45-45 (level 5500)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level 5500 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig6c Control 2 reads 50-50 (level 5500)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level 5500 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig6c a-MSH 1 reads 15-15 (level +5000 on the shared one)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level +5000 on the shared one fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig6c a-MSH 1 reads 27-72 (level +500 on the shared one)",
+   "tier": "not_counted",
+   "n": 46,
+   "note": "step with a level +500 on the shared one fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig6c a-MSH 1 read 39",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "not reproduced: count is far from the trace level"
+  },
+  {
+   "group": "Fig6c a-MSH 2 reads 1-1 (level -5000 on the shared one)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level -5000 on the shared one fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig6c a-MSH 2 reads 28-28 (level +5000 on the shared one)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level +5000 on the shared one fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig6c a-MSH 3 reads 21-21 (level +5000 on the shared one)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level +5000 on the shared one fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig6c oligomycin 1 reads 44-44 (level 5500)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level 5500 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig6c oligomycin 3 reads 33-33 (level 5500)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level 5500 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig6c a-MSH+oligomycin 1 reads 24-68 (level 5800)",
+   "tier": "not_counted",
+   "n": 45,
+   "note": "step with a level 5800 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig6c a-MSH+oligomycin 2 reads 17-17 (level 5800)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level 5800 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig6c a-MSH+oligomycin 2 reads 25-72 (level 5711)",
+   "tier": "not_counted",
+   "n": 48,
+   "note": "step with a level 5711 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig6c a-MSH+oligomycin 3 reads 7-72 (level 6200)",
+   "tier": "not_counted",
+   "n": 66,
+   "note": "step with a level 6200 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig6c a-MSH+oligomycin 3 reads 51-51 (level 4200)",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "one read with a level 4200 fitted to it; reproduced, not counted"
+  },
+  {
+   "group": "Fig5k a-MSH 1 reads 1-5",
+   "tier": "not_counted",
+   "n": 5,
+   "note": "not reproduced: level not found (follows the seed-2025 draws to within a few counts)"
+  },
+  {
+   "group": "Fig5k a-MSH 1 reads 37-72",
+   "tier": "not_counted",
+   "n": 36,
+   "note": "not reproduced: level close to a line of 86-120 counts per read but no exact rule found"
+  },
+  {
+   "group": "Fig5k a-MSH+BAPTA-AM 1 read 1",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "not reproduced: level not found"
+  },
+  {
+   "group": "Fig5k Control 1",
+   "tier": "not_counted",
+   "n": 72,
+   "note": "not reproduced; no stream found by the extension search or the screen"
+  },
+  {
+   "group": "Fig5k a-MSH 2 reads 1-5",
+   "tier": "not_counted",
+   "n": 5,
+   "note": "not reproduced: level not found (follows the seed-2025 draws to within a few counts)"
+  },
+  {
+   "group": "Fig5k a-MSH 2 reads 37-72",
+   "tier": "not_counted",
+   "n": 36,
+   "note": "not reproduced: level close to a line of 86-120 counts per read but no exact rule found"
+  },
+  {
+   "group": "Fig5k a-MSH+BAPTA-AM 2 read 1",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "not reproduced: level not found"
+  },
+  {
+   "group": "Fig5k Control 2",
+   "tier": "not_counted",
+   "n": 72,
+   "note": "not reproduced; no stream found by the extension search or the screen"
+  },
+  {
+   "group": "Fig5k a-MSH 3 reads 1-5",
+   "tier": "not_counted",
+   "n": 5,
+   "note": "not reproduced: level not found (follows the seed-2025 draws to within a few counts)"
+  },
+  {
+   "group": "Fig5k a-MSH 3 reads 37-72",
+   "tier": "not_counted",
+   "n": 36,
+   "note": "not reproduced: level close to a line of 86-120 counts per read but no exact rule found"
+  },
+  {
+   "group": "Fig5k a-MSH+BAPTA-AM 3 read 1",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "not reproduced: level not found"
+  },
+  {
+   "group": "Fig5k Control 3",
+   "tier": "not_counted",
+   "n": 72,
+   "note": "not reproduced; no stream found by the extension search or the screen"
+  },
+  {
+   "group": "Fig8c Control 1",
+   "tier": "not_counted",
+   "n": 72,
+   "note": "not reproduced; no stream found by the extension search or the screen"
+  },
+  {
+   "group": "Fig8c Control 2",
+   "tier": "not_counted",
+   "n": 72,
+   "note": "not reproduced; no stream found by the extension search or the screen"
+  },
+  {
+   "group": "Fig8c Control 3",
+   "tier": "not_counted",
+   "n": 72,
+   "note": "not reproduced; no stream found by the extension search or the screen"
+  },
+  {
+   "group": "Fig8c a-MSH 1",
+   "tier": "not_counted",
+   "n": 72,
+   "note": "not reproduced; no stream found by the extension search or the screen"
+  },
+  {
+   "group": "Fig8c a-MSH 2",
+   "tier": "not_counted",
+   "n": 72,
+   "note": "not reproduced; no stream found by the extension search or the screen"
+  },
+  {
+   "group": "Fig8c a-MSH 3",
+   "tier": "not_counted",
+   "n": 72,
+   "note": "not reproduced; no stream found by the extension search or the screen"
+  },
+  {
+   "group": "Fig8c +a-MSH+MFI8 1",
+   "tier": "not_counted",
+   "n": 72,
+   "note": "not reproduced; no stream found by the extension search or the screen"
+  },
+  {
+   "group": "Fig8c +a-MSH+MFI8 2",
+   "tier": "not_counted",
+   "n": 72,
+   "note": "not reproduced; no stream found by the extension search or the screen"
+  },
+  {
+   "group": "Fig8c +a-MSH+MFI8 3",
+   "tier": "not_counted",
+   "n": 72,
+   "note": "not reproduced; no stream found by the extension search or the screen"
+  }
+ ],
+ "independent_values": 1603,
+ "free_parameters": 25,
+ "derived_values": 24,
+ "not_counted_values": 1466,
+ "evidence_bits": 18181.02,
+ "cost_bits": 832.29,
+ "excess_bits": 17348.73,
+ "log10_chance": -5213.37,
+ "chance": "less than 1 in a trillion",
+ "passes": true
+}

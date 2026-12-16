@@ -1,0 +1,933 @@
+{
+ "method": "rngdetect.report.extend",
+ "accept_bits": 20.0,
+ "decoy_gap_bits": 10.0,
+ "stream_length": 16000,
+ "streams": [
+  {
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "continues": [
+    73,
+    218,
+    363
+   ]
+  },
+  {
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "continues": [
+    186,
+    1929,
+    1990,
+    2089,
+    2121,
+    2256,
+    2275,
+    2286,
+    2571
+   ]
+  },
+  {
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "continues": [
+    65,
+    358,
+    921,
+    1209,
+    1512,
+    1644,
+    1658
+   ]
+  },
+  {
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "continues": [
+    37,
+    182,
+    327
+   ]
+  }
+ ],
+ "results": [
+  {
+   "column": "Fig5k Control 1",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k Control 2",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k Control 3",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k a-MSH 1 reads 1-5",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 5,
+   "status": "not searched",
+   "reason": "fewer than 8 values"
+  },
+  {
+   "column": "Fig5k a-MSH 1 reads 37-72",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 36,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k a-MSH 2 reads 1-5",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 5,
+   "status": "not searched",
+   "reason": "fewer than 8 values"
+  },
+  {
+   "column": "Fig5k a-MSH 2 reads 37-72",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 36,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k a-MSH 3 reads 1-5",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 5,
+   "status": "not searched",
+   "reason": "fewer than 8 values"
+  },
+  {
+   "column": "Fig5k a-MSH 3 reads 37-72",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 36,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c Control 1",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c Control 2",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c Control 3",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c a-MSH 1",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c a-MSH 2",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c a-MSH 3",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c +a-MSH+MFI8 1",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c +a-MSH+MFI8 2",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c +a-MSH+MFI8 3",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 1,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k Control 1",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k Control 2",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k Control 3",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k a-MSH 1 reads 1-5",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 5,
+   "status": "not searched",
+   "reason": "fewer than 8 values"
+  },
+  {
+   "column": "Fig5k a-MSH 1 reads 37-72",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 36,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k a-MSH 2 reads 1-5",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 5,
+   "status": "not searched",
+   "reason": "fewer than 8 values"
+  },
+  {
+   "column": "Fig5k a-MSH 2 reads 37-72",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 36,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k a-MSH 3 reads 1-5",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 5,
+   "status": "not searched",
+   "reason": "fewer than 8 values"
+  },
+  {
+   "column": "Fig5k a-MSH 3 reads 37-72",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 36,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c Control 1",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c Control 2",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c Control 3",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c a-MSH 1",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c a-MSH 2",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c a-MSH 3",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c +a-MSH+MFI8 1",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c +a-MSH+MFI8 2",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c +a-MSH+MFI8 3",
+   "generator": "numpy_pcg64:normal",
+   "seed": 42,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k Control 1",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k Control 2",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k Control 3",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k a-MSH 1 reads 1-5",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 5,
+   "status": "not searched",
+   "reason": "fewer than 8 values"
+  },
+  {
+   "column": "Fig5k a-MSH 1 reads 37-72",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 36,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k a-MSH 2 reads 1-5",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 5,
+   "status": "not searched",
+   "reason": "fewer than 8 values"
+  },
+  {
+   "column": "Fig5k a-MSH 2 reads 37-72",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 36,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k a-MSH 3 reads 1-5",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 5,
+   "status": "not searched",
+   "reason": "fewer than 8 values"
+  },
+  {
+   "column": "Fig5k a-MSH 3 reads 37-72",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 36,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c Control 1",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c Control 2",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c Control 3",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c a-MSH 1",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c a-MSH 2",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c a-MSH 3",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c +a-MSH+MFI8 1",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c +a-MSH+MFI8 2",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c +a-MSH+MFI8 3",
+   "generator": "numpy_pcg64:normal",
+   "seed": 123,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k Control 1",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k Control 2",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k Control 3",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k a-MSH 1 reads 1-5",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 5,
+   "status": "not searched",
+   "reason": "fewer than 8 values"
+  },
+  {
+   "column": "Fig5k a-MSH 1 reads 37-72",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 36,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k a-MSH 2 reads 1-5",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 5,
+   "status": "not searched",
+   "reason": "fewer than 8 values"
+  },
+  {
+   "column": "Fig5k a-MSH 2 reads 37-72",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 36,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig5k a-MSH 3 reads 1-5",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 5,
+   "status": "not searched",
+   "reason": "fewer than 8 values"
+  },
+  {
+   "column": "Fig5k a-MSH 3 reads 37-72",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 36,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c Control 1",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c Control 2",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c Control 3",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c a-MSH 1",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c a-MSH 2",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c a-MSH 3",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c +a-MSH+MFI8 1",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c +a-MSH+MFI8 2",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Fig8c +a-MSH+MFI8 3",
+   "generator": "numpy_pcg64:normal",
+   "seed": 2025,
+   "n": 72,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  }
+ ],
+ "values_file": "unexplained_columns.csv"
+}

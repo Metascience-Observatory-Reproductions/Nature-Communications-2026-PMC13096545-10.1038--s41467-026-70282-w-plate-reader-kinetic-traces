@@ -1,0 +1,13 @@
+sheet,comparison,mean_diff,ci_95,below_threshold,summary,adjusted_p,pair
+Fig5b,Control vs. a-MSH,0.7362,0.4653 to 1.007,Yes,***,0.0001,A-B
+Fig5b,Control vs. si-STIM1#1+a-MSH,0.09651,-0.1744 to 0.3674,No,ns,0.6768,A-C
+Fig5b,Control vs. si-STIM1#2+a-MSH,0.08825,-0.1827 to 0.3592,No,ns,0.7306,A-D
+Fig5b,a-MSH vs. si-STIM1#1+a-MSH,-0.6397,-0.9106 to -0.3688,Yes,***,0.0003,B-C
+Fig5b,a-MSH vs. si-STIM1#2+a-MSH,-0.6479,-0.9189 to -0.3770,Yes,***,0.0003,B-D
+Fig5b,si-STIM1#1+a-MSH vs. si-STIM1#2+a-MSH,-0.008255,-0.2792 to 0.2627,No,ns,0.9996,C-D
+Fig6d,Control vs. a-MSH,0.7478,0.4987 to 0.9969,Yes,****,<0.0001,A-B
+Fig6d,Control vs. oligomycin,-0.1318,-0.3809 to 0.1172,No,ns,0.3854,A-C
+Fig6d,Control vs. a-MSH+oligomycin,0.01477,-0.2343 to 0.2638,No,ns,0.9974,A-D
+Fig6d,a-MSH vs. oligomycin,-0.8796,-1.129 to -0.6306,Yes,****,<0.0001,B-C
+Fig6d,a-MSH vs. a-MSH+oligomycin,-0.733,-0.9821 to -0.4840,Yes,****,<0.0001,B-D
+Fig6d,oligomycin vs. a-MSH+oligomycin,0.1466,-0.1025 to 0.3956,No,ns,0.3059,C-D

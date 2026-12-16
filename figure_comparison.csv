@@ -1,0 +1,13 @@
+figure,sheet,mark,plotted_marks,file_values,file_values_with_mark,reproduced_values,reproduced_with_mark,other_values,other_with_mark,marks_without_file_value,max_abs_diff,tolerance
+5a,Fig5a,mean trace vertices,292,292,292,290,290,2,2,0,0.00114,+-0.002
+5a,Fig5a,error bars (s.e.m.),288,288,288,286,286,2,2,0,0.00106,+-0.002
+5b,Fig5b,replicate dots,12,12,12,12,12,0,0,0,0.00060,+-0.002
+5b,Fig5b,bar heights (mean),4,4,4,,,,,0,0.00053,+-0.002
+5b,Fig5b,error bars (s.e.m.),4,4,4,,,,,0,0.00036,+-0.002
+5k,Fig5k,mean trace vertices,219,219,219,102,102,117,117,0,0.00157,+-0.002
+5k,Fig5k,error bars (s.e.m.),215,216,216,102,102,114,114,0,0.00149,+-0.002
+6c,Fig6c,mean trace vertices,292,292,292,291,291,1,1,0,0.00118,+-0.002
+6c,Fig6c,error bars (s.e.m.),288,288,288,287,287,1,1,0,0.00112,+-0.002
+6d,Fig6d,replicate dots,12,12,12,12,12,0,0,0,0.00131,+-0.002
+6d,Fig6d,bar heights (mean),4,4,4,,,,,0,0.00126,+-0.002
+6d,Fig6d,error bars (s.e.m.),4,4,4,,,,,0,0.00030,+-0.002
