@@ -6,6 +6,7 @@
 - Recipe: a round level plus NumPy normal noise (`default_rng(42)`, `default_rng(123)`, `default_rng(2025)`, `np.random.seed(1)`), rounded down to a whole count, divided by the trace's first count, minus 1.
 - The paper presents the traces as measurements: "MELOPS fluorescence was monitored kinetically at 5-min intervals using a plate reader" (Fig. 5 and 6 legends). It does not say any values were simulated.
 - The 3 h bars in `Fig5b` and `Fig6d` copy the generated 180 min read, and the Tukey tests printed beside them recompute exactly.
+- Another **1,533 values** in sheets `Fig7b` and `Fig7d` (iATPSnFR2 green/red ratio traces) reproduce to within 5×10⁻⁷ with `fig7.py`, using the draws that the Fig5k recipe leaves unused. They are not in the count above.
 
 ## Recipe in plain words
 
@@ -326,7 +327,11 @@ Four seeds in two NumPy generators. Positions count normal draws only: trace *k*
 | 1 | NumPy legacy `RandomState` (`np.random.seed`) | 3 | 213 | 3 runs from 2 to 362 | Fig5k columns H–J (α-MSH+BAPTA-AM), rows 4–74 |
 | **Total** | | **47** | **1603** | | |
 
-Each sheet has its own seeds, all common choices; none is restarted in another sheet. Fig5a's six skipped traces (normals 441–1322) appear nowhere in the Source Data.
+Each sheet has its own seeds, all common choices. Seed 2025 is restarted in `Fig7d` (see Figure 7). Fig5a's six skipped traces (normals 441–1322) appear nowhere in the Source Data.
+
+## Figure 7 and the draws that looked unused
+
+In sheets `Fig7b` and `Fig7d`, each value is a green/red ratio. Both channels are built from 73-plus-72-draw series like the Fig5k traces, and `Fig7d` restarts the Fig5k seed 2025. `python fig7.py` reproduces 21 of 24 traces: 1,533 cells, with 22 fitted constants, all within 5×10⁻⁷. These cells are not scored below. Details are in [FIG7.md](FIG7.md).
 
 ## Supporting observations
 
@@ -346,12 +351,13 @@ From `python checks.py`:
 - **428 step and spike cells** reproduce only with levels fitted to them (for example 5,711 counts).
 - **Fig5k α-MSH at 5–25 and 185–360 min** follow the seed-2025 draws to within a few counts, but no exact level was found. Also not found: Fig5k α-MSH+BAPTA-AM at 5 min and the Fig5k divisors.
 - **Fig5k Control and Fig8c**: no stream found by the screen or the follow-up search (`extension_search.md`).
+- **Fig7d α-MSH+2DG, Fig7g, Fig7i, FigSup2a**: not matched (see FIG7.md).
 
 Possible explanations, neutrally: placeholder traces never replaced by measurements, manual edits of single cells, or a route not considered here.
 
 ## Open checks
 
-- The triage saw Fig8c columns H–J resembling the seed-123 draws of Fig6c H–J mixed with seed-42 draws, not exactly; a two-term search could test it.
+- Fig8c +α-MSH+MFI8 2 correlates with the seed-123 draws of Fig6c oligomycin 2 (r = 0.89), but no exact rule was found.
 - A level rule for Fig5k α-MSH at 5–25 and 185–360 min.
 
 ## Technical notes
@@ -441,6 +447,7 @@ cover the rest of the reproduction.
 | `README.md` | This write-up. |
 | `recipe.md` | The recipe in brief. |
 | `source_data_kinetic_traces.csv` | Transcription of sheets Fig5a, Fig5b, Fig5k, Fig6c, Fig6d, Fig8c, one row per cell. |
+| `FIG7.md`, `fig7.py`, `source_data_fig7.csv`, `compare_fig7.csv` | Figure 7 write-up, generator, transcription, comparison. |
 | `source_data_tukey.csv` | Transcription of the Tukey tables printed in Fig5b and Fig6d. |
 | `replay.py` | Regenerates the traces, compares every cell, writes `compare.csv`. |
 | `compare.csv` | Published, generated and difference for every cell. |
@@ -461,6 +468,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
+python fig7.py
 python make_overlays.py   # needs sources/s41467-026-70282-w.pdf
 cd rngdetect_replay_kit && python replay.py
 ```
