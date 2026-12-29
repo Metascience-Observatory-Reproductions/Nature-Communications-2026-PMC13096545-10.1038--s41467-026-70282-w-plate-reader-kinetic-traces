@@ -36,6 +36,10 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pymupdf
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 HERE = Path(__file__).resolve().parent
 PDF = HERE / "sources" / "s41467-026-70282-w.pdf"
 ZOOM = 6                     # pixels per PDF point in the local overlays

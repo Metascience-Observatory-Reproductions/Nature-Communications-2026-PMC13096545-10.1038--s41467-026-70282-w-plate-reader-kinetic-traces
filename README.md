@@ -457,6 +457,7 @@ cover the rest of the reproduction.
 | `chance.json` | The scorer's counts and evidence. |
 | `extension_search.md`, `.json` | Follow-up search of the unreproduced columns. |
 | `make_overlays.py` | Figure comparison (article PDF in `sources/`). |
+| `fetch_sources.py` | Downloads the PDF. |
 | `figure_comparison.csv`, `figure_points.csv` | Counts; measured marks. |
 | `overlays/` | Replots. |
 | `requirements.txt` | NumPy, SciPy, PyMuPDF, matplotlib. |
@@ -469,7 +470,7 @@ pip install -r requirements.txt
 python replay.py
 python checks.py
 python fig7.py
-python make_overlays.py   # needs sources/s41467-026-70282-w.pdf
+python make_overlays.py
 cd rngdetect_replay_kit && python replay.py
 ```
 
